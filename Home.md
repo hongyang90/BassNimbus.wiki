@@ -1,5 +1,5 @@
 Welcome to the BassNimbus wiki!
 
-### BASS NIMBUS DESIGN DOCUMENTS
+## BassNimbus Design Documents
 * [Schema](https://github.com/hongyang90/Full-Stack-Project/wiki/Schema)
 
