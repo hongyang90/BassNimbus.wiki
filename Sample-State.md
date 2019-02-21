@@ -5,7 +5,7 @@
       1: {
         id: 1,
         username: "songlover10",
-        email: 'email@email.com'
+        email: 'mixmaster@gmail.com'
         authoredTrackIds: [22, 4],
         authoredPlaylistIds: [4,7],
         authoredAlbumIds: [],
@@ -18,7 +18,7 @@
       2: {
         id: 2,
         username: "hunter12",
-        email: 'something@email.com'
+        email: 'somethingweird@email.com'
         authoredTrackIds: [1],
         authoredPlaylistIds: [],
         authoredAlbumIds: [],
@@ -77,7 +77,7 @@
     playlists: {
       4: {
         id: 4,
-        title: "Amazing Playlist",
+        title: "Deep House",
         trackIds: [6,8,99],
         likeIds: [],
         authorId: 5,
@@ -86,7 +86,7 @@
       },
       55: {
         id: 55,
-        title: "Wow!!",
+        title: "Hip Hop",
         trackIds: [66, 77, 88, 432],
         likeIds: [54],
         authorId: 3,
@@ -97,7 +97,7 @@
     albums: {
       7: {
         id: 7,
-        title: "Best Album",
+        title: "The Revival",
         trackIds: [69],
         likeIds: [4],
         authorId: 5,
@@ -106,7 +106,7 @@
       },
       9: {
         id: 55,
-        title: "Wow!!",
+        title: "Next",
         trackIds: [66, 77, 88, 432],
         likeIds: [4],
         authorId: 3,
@@ -132,7 +132,7 @@
     genres: {
       3: {
         id: 43,
-        category: "Chill VIbes",
+        category: "Chill Vibes",
         albumId: 5,
         trackId: ,
         playlistId: ,
