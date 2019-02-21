@@ -66,11 +66,15 @@
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `track_id`        | integer   | not null, indexed, foreign key |
+| `album_id`        | integer   | not null, indexed, foreign key |
+| `playlist_id`     | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `author_id` references `users` unique: true
 + `track_id` references `tracks` unique: true
++ `album_id` references `albums` unique: true
++ `playlist_id` references `playlists` unique: true
 
 
 ## `genres`
