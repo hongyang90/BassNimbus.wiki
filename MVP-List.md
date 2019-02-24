@@ -13,3 +13,38 @@ BassNimbus, inspired by the widely used website SoundCloud, is an online audio a
 * Users can listen to other users' uploaded songs (read)
 * Users can edit their song info (update)
 * Users can remove their own songs (delete)
+* Layout song show page
+### 4. Continuous Audio Player with Progress Bar (3days)
+* Audio can be listened to on browser
+* Audio Player persists across different pages
+* Progress Bar shows how much of song has been listened to
+* Audio Player will have play/pause, next, back, and volume control buttons
+* User can skip to a certain part by clicking on the progress bar
+* Style Audio Player with song information and photo
+### 5. Comments (2 days)
+* Users can post comments on songs
+* Users can delete their own comments
+* Users can comment on other users' comments
+* Style comments layout
+### 6. User Pages (2 days)
+* User page will have a cover photo with profile photo
+* User page will show a sample of songs uploaded, comments made, and other users that they follow
+* Users can visit other user pages 
+* Style user page
+### 7. Production README
+* Description of BassNimbus and it's features
+
+### Future Features
+
+### 8. WaveForms
+* Show a waveform as a progress bar in the browser
+
+### 9. Playlists
+* Users can create playlists by adding songs from other users
+* Playlists are displayed on user page
+
+### 10. Likes
+* Users can like and unlike songs/playlists
+* Liked songs/playlists will show up in a separate feed on user page
+
+
