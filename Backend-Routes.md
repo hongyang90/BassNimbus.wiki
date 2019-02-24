@@ -1,25 +1,25 @@
 # Routes
 
-### HTML
+## HTML
 * GET ```/``` StaticPagesController#root
 
-### API Endpoints
-Session
+## API Endpoints
+### Session
 * POST ```/api/session``` -login
 * DELETE ```/api/session``` -logout
 
-User
+## User
 * POST ```/api/users``` - signup
 * GET ```/api/users/:id``` - find a single user (user show page)
 
-Songs
+## Songs
 * POST ```/api/songs```- upload(create) a song
 * DELETE ```/api/songs/:id``` - remove a song
 * GET ```/api/songs/:id```- find a specific song
 * GET ```/api/songs``` - fetch all songs (for search)
 * PATCH ```/api/songs/:id```- edit a song
 
-Comments
+## Comments
 * POST ```/api/songs/:id/comments``` - create a comment on a song
 * DELETE ```/api/comments```- delete a comment
 
