@@ -32,7 +32,7 @@
      * ```CommentsContainer```
         * ```CommentsForm```
         * ```CommentsIndexItem```
-  * route: ```/songs/new```
+  * route: ```/songs/upload```
      * ```Song Form```
   * route: ```/songs/:id/edit```
      * ```Song Form```
