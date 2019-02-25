@@ -26,7 +26,7 @@
    * route: ```/discover```
       * ```SongIndexItem```
 
-## Song
+## Songs
   * route: ```/songs/:id```
      * ```SongShow```
      * ```CommentsContainer```
