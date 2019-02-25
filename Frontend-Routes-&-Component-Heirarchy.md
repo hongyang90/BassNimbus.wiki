@@ -1,8 +1,8 @@
 # Component Hierarchy
 
 * Root
-   * App
-    * Navbar
+  * App
+     * Navbar
      * MainPage
      * UserPage
      * SongPage
