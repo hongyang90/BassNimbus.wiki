@@ -12,21 +12,31 @@
       * ```SongIndexItem```
 
 ## Login/Signup
-  * route: ```/login``` & ```/signup```
-  * ```Session Form```
+  * route: ```/login``` 
+     * ```Session Form```
+  * route: ```/signup```
+     * ```Session Form```
  
-## User Page
+## Users
    * route: ```/users/:id```
-   * UserShow
+      * ```UserShow```
+   * route: ```/users/:id/songs```
+      * ```UserSongIndex```
+         * ```UserSongIndexItem```
+   * route: ```/discover```
+      * ```SongIndexItem```
 
-## Song Page
+## Song
   * route: ```/songs/:id```
-  * SongShow
-  * SongIndexItem
-  * CommentsForm
-  * CommentsContainer
-  * CommentsIndexItem
-
+     * ```SongShow```
+     * ```CommentsContainer```
+        * ```CommentsForm```
+        * ```CommentsIndexItem```
+  * route: ```/songs/new```
+     * ```Song Form```
+  * route: ```/songs/:id/edit```
+     * ```Song Form```
+  
 
 
    
