@@ -42,7 +42,7 @@
 + `playlist_id` references `playlists`
 + `album_id` references `albums` unique: true
 
-## Bonus Features
+## Possible Bonus Features
 
 
 ## `playlists`
