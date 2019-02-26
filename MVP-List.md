@@ -21,7 +21,7 @@ BassNimbus, inspired by the widely used website SoundCloud, is an online audio a
 * Audio Player will have play/pause, next, back, and volume control buttons
 * User can skip to a certain part by clicking on the progress bar
 * Style Audio Player with song information and photo
-### 5. Comments (2 days)
+### 5. Comments (1 day)
 * Users can post comments on songs
 * Users can delete their own comments
 * Users can comment on other users' comments
