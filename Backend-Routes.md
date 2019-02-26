@@ -20,7 +20,7 @@
 * PATCH ```/api/songs/:id```- edit a song
 
 ## Comments
-* POST ```/api/songs/:id/comments``` - create a comment on a song
+* POST ```/api/comments``` - create a comment on a song
 * DELETE ```/api/comments```- delete a comment
 
 
