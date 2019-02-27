@@ -34,12 +34,10 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `artist_id`          | integer   | not null, indexed, foreign key |
-| `playlist_id`        | integer   | indexed, foreign key           |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `author_id` references `users` unique: true
-+ `playlist_id` references `playlists`
 + `album_id` references `albums` unique: true
 
 ## Possible Bonus Features
