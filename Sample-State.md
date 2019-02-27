@@ -41,9 +41,7 @@
         title: "Amazing Song",
         trackId: 6,
         postId: 5,
-        authorId: 5,
-        commentIds: [33],
-
+        authorId: 5,  
       },
       33: {
         id: 33,
@@ -51,7 +49,6 @@
         trackId: 2,
         postId: ,
         authorId: 6,
-        commentIds: [],
       },
     }
   },
