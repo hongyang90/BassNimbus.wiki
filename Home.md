@@ -1,6 +1,6 @@
 Welcome to the BassNimbus wiki!
 
-[Live Site!](https://bassnimbus.herokuapp.com)
+* [Live Site!](https://bassnimbus.herokuapp.com)
 
 ## BassNimbus Design Documents
 * [MVP List](https://github.com/hongyang90/BassNimbus/wiki/MVP-List)
